@@ -1,0 +1,22 @@
+feature,importance
+age,0.1948986
+ever_married_Yes,0.07451756
+gender_Male,0.07026456
+hypertension,0.05721159
+ever_married_No,0.052834205
+bmi,0.048070762
+smoking_status_Unknown,0.047153864
+heart_disease,0.047015674
+avg_glucose_level,0.04588075
+work_type_children,0.04552376
+work_type_Self-employed,0.04069297
+work_type_Govt_job,0.03994837
+gender_Female,0.03951815
+Residence_type_Rural,0.035266053
+smoking_status_never smoked,0.03322101
+smoking_status_formerly smoked,0.03302044
+Residence_type_Urban,0.032133248
+work_type_Private,0.03188096
+smoking_status_smokes,0.030947417
+work_type_Never_worked,0.0
+gender_Other,0.0

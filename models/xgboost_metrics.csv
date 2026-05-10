@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC,PR-AUC,Training Time (seconds),Total Prediction Time (seconds),Prediction Time per Patient (seconds)
+XGBoost Classifier,0.7837573385518591,0.1593625498007968,0.8,0.26578073089701,0.8406995884773663,0.25498302135309775,0.32737183570861816,0.02722764015197754,2.6641526567492698e-05

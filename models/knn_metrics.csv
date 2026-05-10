@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC,PR-AUC,Training Time (seconds),Total Prediction Time (seconds),Prediction Time per Patient (seconds)
+KNN Classifier,0.9510763209393346,0.0,0.0,0.0,0.7237962962962963,0.11529392502849577,0.032646894454956055,5.203380823135376,0.005091370668429918

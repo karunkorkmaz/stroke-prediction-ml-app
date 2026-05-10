@@ -1,0 +1,22 @@
+feature,importance
+age,0.5136731549551542
+avg_glucose_level,0.10849618538715995
+bmi,0.09589327511518388
+ever_married_No,0.04426596461293771
+hypertension,0.042008605330345894
+ever_married_Yes,0.0418536648158603
+work_type_children,0.03192493894730977
+heart_disease,0.02329028971100543
+work_type_Self-employed,0.015934981372449718
+smoking_status_formerly smoked,0.011348070608950817
+smoking_status_never smoked,0.009683560381227327
+work_type_Private,0.009152756000539686
+Residence_type_Rural,0.009011715833845357
+smoking_status_Unknown,0.007789483399193198
+gender_Female,0.007614879844993709
+Residence_type_Urban,0.007181565826669081
+gender_Male,0.007153261724212549
+work_type_Govt_job,0.0071397036042153104
+smoking_status_smokes,0.006583942528746091
+work_type_Never_worked,0.0
+gender_Other,0.0

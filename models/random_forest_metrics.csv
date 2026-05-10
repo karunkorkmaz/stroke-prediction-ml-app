@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC,PR-AUC,Training Time (seconds),Total Prediction Time (seconds),Prediction Time per Patient (seconds)
+Random Forest Classifier,0.7377690802348337,0.1342281879194631,0.8,0.22988505747126436,0.8344650205761316,0.24952665345775932,0.4987480640411377,0.13226699829101562,0.00012941976349414446
